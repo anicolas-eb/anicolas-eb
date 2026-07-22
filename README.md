@@ -1,16 +1,34 @@
+## 🍀 Lucky Number
 
+## Overview
 
-<!--
-**anicolas-eb/anicolas-eb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Lucky Number** is a browser-based number guessing game where players attempt to discover a randomly generated **lucky number**. After each guess, the game provides feedback indicating whether the player's guess is too high or too low. The objective is to correctly guess the lucky number before running out of attempts while earning the highest possible score.
 
-Here are some ideas to get you started:
+This project is developed using **HTML, CSS, and JavaScript**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Features
+
+- Three difficulty levels
+- Score tracking
+- Hint system
+- Previous guesses
+- Local Storage
+- Responsive design
+- Light/Dark mode
+
+---
+
+## Documentation
+
+- [Requirements](requirements.md)
+- [Design](design.md)
+
+---
+
+## Author
+
+Andrea Nicolas
+CS 351 - Summer 2026
+CSU East Bay (eb1217)
