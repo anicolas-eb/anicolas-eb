@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <!-- character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- make website responsive on all screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- browser tab title -->
+    <title>🍀 Lucky Number</title>
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- external css -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- page wrapper -->
+    <div class="page">
+
+        <!-- main game card -->
+        <main class="container">
+
+            <!-- header -->
+
+            <header class="header">
+
+                <h1>🍀 Lucky Number</h1>
+
+                <p class="subtitle">
+                    Guess the lucky number before you run out of attempts!
+                </p>
+
+            </header>
+
+            <!-- difficulty -->
+
+            <section class="difficulty-section">
+
+                <label for="difficulty">
+                    Difficulty
+                </label>
+
+                <select id="difficulty">
+
+                    <option value="easy" selected>
+                        Easy
+                    </option>
+
+                    <option value="medium">
+                        Medium
+                    </option>
+
+                    <option value="hard">
+                        Hard
+                    </option>
+
+                </select>
+
+            </section>
+
+            <!-- guess input -->
+
+            <section class="guess-section">
+
+                <input
+                    type="number"
+                    id="guessInput"
+                    placeholder="Enter your guess..."
+                    min="1"
+                >
+
+                <button id="guessBtn">
+                    Guess
+                </button>
+
+            </section>
+
+            <!-- feedback -->
+
+            <section class="message-section">
+
+                <p id="message">
+                    🍀 Welcome! Press "Guess" to begin.
+                </p>
+
+            </section>
+
+            <!-- game stats -->
+
+            <section class="stats">
+
+                <article class="stat-card">
+
+                    <h3>Score</h3>
+
+                    <p id="score">
+                        100
+                    </p>
+
+                </article>
+
+                <article class="stat-card">
+
+                    <h3>Attempts</h3>
+
+                    <p id="attempts">
+                        10
+                    </p>
+
+                </article>
+
+                <article class="stat-card">
+
+                    <h3>Range</h3>
+
+                    <p id="range">
+                        1–100
+                    </p>
+
+                </article>
+
+            </section>
+
+            <!-- previous guesses -->
+
+            <section class="history-section">
+
+                <h2>
+                    Previous Guesses
+                </h2>
+
+                <div id="guessHistory" class="history">
+
+                    No guesses yet.
+
+                </div>
+
+            </section>
+
+            <!-- game controls -->
+
+            <section class="button-section">
+
+                <button id="hintBtn">
+                    💡 Hint
+                </button>
+
+                <button id="newGameBtn">
+                    🔄 New Game
+                </button>
+
+            </section>
+
+            <!-- leaderboard -->
+
+            <section class="leaderboard-section">
+
+                <h2>
+                    🏆 Leaderboard
+                </h2>
+
+                <ol id="leaderboard">
+
+                    <!-- leaderboard entries -->
+
+                </ol>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- external js -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

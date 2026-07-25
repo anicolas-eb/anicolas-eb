@@ -1,0 +1,347 @@
+/* ========= RESET ========= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========= BODY ========= */
+
+body {
+    font-family: "Inter", sans-serif;
+    background: linear-gradient(135deg, #eef9ea, #d8f3dc);
+    color: #2f3e2f;
+    min-height: 100vh;
+}
+
+/*  enters the game on the page */
+.page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+/* ========= MAIN CONTAINER ========= */
+
+.container {
+    width: 100%;
+    max-width: 650px;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    padding: 35px;
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.12);
+
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+/* ========= HEADER ========= */
+
+.header {
+    text-align: center;
+}
+
+.header h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 2.4rem;
+    color: #2d6a4f;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #555;
+    line-height: 1.5;
+}
+
+/* ========= DIFFICULTY ========= */
+
+.difficulty-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.difficulty-section label {
+    font-weight: 600;
+}
+
+select {
+    width: 170px;
+
+    padding: 10px;
+
+    border-radius: 10px;
+
+    border: 2px solid #95d5b2;
+
+    background: white;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+select:hover,
+select:focus {
+    border-color: #2d6a4f;
+    outline: none;
+}
+
+/* ========= GUESS SECTION ========= */
+
+.guess-section {
+    display: flex;
+    gap: 12px;
+}
+
+#guessInput {
+    flex: 1;
+
+    padding: 14px;
+
+    font-size: 1rem;
+
+    border-radius: 12px;
+
+    border: 2px solid #b7e4c7;
+
+    transition: .25s;
+}
+
+#guessInput:focus {
+    outline: none;
+
+    border-color: #2d6a4f;
+
+    box-shadow: 0 0 0 4px rgba(82,183,136,.2);
+}
+
+/* ========= BUTTONS ========= */
+
+button {
+    border: none;
+
+    border-radius: 12px;
+
+    padding: 14px 18px;
+
+    cursor: pointer;
+
+    font-size: 1rem;
+
+    font-weight: 600;
+
+    transition:
+        transform .15s,
+        background .2s,
+        box-shadow .2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 18px rgba(0,0,0,.12);
+}
+
+button:active {
+    transform: scale(.98);
+}
+
+#guessBtn {
+    background: #2d6a4f;
+    color: white;
+}
+
+#guessBtn:hover {
+    background: #1b4332;
+}
+
+.button-section {
+    display: flex;
+    gap: 15px;
+}
+
+#hintBtn {
+    flex: 1;
+
+    background: #ffd166;
+    color: #333;
+}
+
+#hintBtn:hover {
+    background: #fcbf49;
+}
+
+#newGameBtn {
+    flex: 1;
+
+    background: #40916c;
+    color: white;
+}
+
+#newGameBtn:hover {
+    background: #2d6a4f;
+}
+
+/* ========= MESSAGE ========= */
+
+.message-section {
+    text-align: center;
+}
+
+#message {
+    background: #f1faee;
+
+    border-left: 6px solid #52b788;
+
+    padding: 16px;
+
+    border-radius: 12px;
+
+    font-weight: 600;
+}
+
+/* ========= STATS ========= */
+
+.stats {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+}
+
+.stat-card {
+    background: #f8fff7;
+
+    border: 2px solid #d8f3dc;
+
+    border-radius: 15px;
+
+    padding: 18px;
+
+    text-align: center;
+}
+
+.stat-card h3 {
+    color: #555;
+
+    margin-bottom: 10px;
+
+    font-size: .95rem;
+}
+
+.stat-card p {
+    font-size: 1.8rem;
+
+    color: #2d6a4f;
+
+    font-weight: bold;
+}
+
+/* ========= HISTORY ========= */
+
+.history-section h2,
+.leaderboard-section h2 {
+    margin-bottom: 15px;
+
+    font-family: "Poppins", sans-serif;
+
+    color: #2d6a4f;
+}
+
+.history {
+    min-height: 60px;
+
+    background: #f8fff7;
+
+    border: 2px solid #d8f3dc;
+
+    border-radius: 12px;
+
+    padding: 15px;
+
+    line-height: 1.7;
+
+    word-wrap: break-word;
+}
+
+/* ========= LEADERBOARD ========= */
+
+#leaderboard {
+    background: #f8fff7;
+
+    border: 2px solid #d8f3dc;
+
+    border-radius: 12px;
+
+    padding: 20px;
+
+    padding-left: 40px;
+
+    min-height: 120px;
+}
+
+#leaderboard li {
+    margin-bottom: 10px;
+
+    font-weight: 500;
+}
+
+/* ========= SCROLLBAR ========= */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #95d5b2;
+    border-radius: 10px;
+}
+
+/* ========= RESPONSIVE ========= */
+
+@media (max-width: 700px) {
+
+    .container {
+        padding: 25px;
+    }
+
+    .guess-section {
+        flex-direction: column;
+    }
+
+    .button-section {
+        flex-direction: column;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .difficulty-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    select {
+        width: 100%;
+    }
+
+    .header h1 {
+        font-size: 2rem;
+    }
+
+}
