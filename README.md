@@ -19,17 +19,23 @@ This project is developed using **HTML, CSS, and JavaScript**.
 ## Documentation
 
 - [Requirements](requirements.md)
-- [Design](design.md)
 
 ---
 
-## Getting Started
-- *work in progress*
+## Getting Started - User Flow
+
+1. Select a difficulty level.
+2. Start a new game.
+3. Enter a guess.
+4. Receive feedback.
+5. Continue until the number is guessed or attempts run out.
+6. Enter a name to save the score to the leaderboard.
+7. Start another game.
 
 ---
 
 ## Author
 
-- **Andrea Nicolas**
-- CS 351 - Summer 2026
-- CSU East Bay (eb1217)
+**Andrea Nicolas**  
+CS 351 - Summer 2026  
+CSU East Bay (eb1217)  
